@@ -65,4 +65,3 @@ LIMIT 5;
 - Arthritis is most common condition
 - Gender split nearly equal — 27,726 Female | 27,774 Male
 - LLC Smith handles most patients among all hospitals
-- 
